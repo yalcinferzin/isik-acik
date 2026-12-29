@@ -57,3 +57,7 @@ More detailed notes in Turkish are in [docs/gelistirme-notlari.md](docs/gelistir
 ## How it was built
 
 I designed this app and built it with AI assistance (Claude), to use with my friends while studying. I chose the idea, the features and the look, and decided what to change. The AI wrote much of the code.
+
+## Status
+
+This project is still being developed.
