@@ -1,0 +1,8 @@
+node_modules
+dist
+.wrangler
+.dev.vars
+.env
+
+# Avatar images are not part of this repository (see README)
+gorseller/avatarlar/

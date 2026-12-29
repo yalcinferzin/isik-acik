@@ -1,0 +1,10 @@
+{
+  "name": "isik-acik",
+  "main": "dist/worker.js",
+  "compatibility_date": "2026-06-01",
+  "no_bundle": true,
+  // Tüm veriler (hesaplar, gruplar, süreler, mesajlar) bu Durable Object'in SQLite'ında durur
+  "durable_objects": { "bindings": [{ "name": "HUB", "class_name": "Hub" }] },
+  // Yayındaki uygulama da v1'de. Bu satırı değiştirme ya da silme.
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Hub"] }]
+}
