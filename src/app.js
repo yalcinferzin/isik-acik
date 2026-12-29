@@ -280,7 +280,7 @@ function badges(tot) {
   const m = S.me, f = k => m.flags.includes(k), P = new Set(m.places.map(p => p.place)), b = Math.max(bestStreak(), streak());
   return [['İlk Işık', 'İlk pencereni yak', wins(tot) >= 1], ['Gece Kuşu', 'Gece yarısından sonra çalış', f('night')], ['Sabahın Körü', 'Sabah 5 ile 8 arası başla', f('early')], ['Kampüs Turu', '5 farklı yerde çalış', P.size >= 5], ['Çatı Katı', "Çatı'da çalış", P.has('Çatı')], ['Kuzey-Güney Hattı', 'Hem kuzeyde hem güneyde çalış', P.has('Kütüphane') && (P.has('Güney Çarşı') || P.has('Güney Study'))], ['Maraton', 'Bir günde 4 saat çalış', m.best >= 14400], ['Sönmeyen Işık', '7 gün üst üste çalış', b >= 7], ['Deniz Feneri', '30 gün üst üste çalış', b >= 30], ['Yüz Pencere', '100 pencere yak', wins(tot) >= 100], ['Mola Arkadaşı', 'Birinin molasına katıl', f('mola')], ['Davetkâr', 'Çağrına biri gelsin', f('davet')]];
 }
-const IMZA = '<p class="imza"><i></i>ZFY tarafından yapıldı</p>';
+const IMZA = '<p class="imza"><i></i>ZFY tarafından geliştirildi</p>';
 function render() {
   if (!S) return; $('#app').dataset.tab = tab; scene();
   document.querySelectorAll('nav button').forEach(b => { const o = b.dataset.v === tab; b.classList.toggle('on', o); o ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'); });
